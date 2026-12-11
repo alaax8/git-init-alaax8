@@ -1,1 +1,2 @@
 Hi, I am Alaa, a 2nd-year IT student.
+Currently practicing Git workflow and branching.
